@@ -87,7 +87,7 @@ The source of the information below is located [here](https://www.ibm.com/suppor
 
 The actual implementation of the state machine is [here](https://github.com/IBMStreams/OSStreams/blob/main/src/java/platform/com.ibm.streams.platform/src/com/ibm/streams/instance/sam/fsm/PeFsm.java#L43).
 
-![PeFSM](../../img/pefsm.png)
+![pefsm](https://user-images.githubusercontent.com/73404/108543989-1ed12680-72e6-11eb-84a5-0b63b0c296a6.png)
 
 #### Reconciliation
 
@@ -153,14 +153,14 @@ the runtime to expose a Prometheus-compatible service in the pods.
 Prometheus is the metrics scraper. Its role is to mostly collect metrics, but
 it offers a crude web interface:
 
-![Prometheus](../../img/prometheus.jpg)
+![prometheus](https://user-images.githubusercontent.com/73404/108544149-593ac380-72e6-11eb-9e2a-2e89b32d7367.jpg)
 
 ##### Grafana
 
 Grafana is the grapher. It interfaces itself with Prometheus and can be
 configured in many ways to display the collected metrics:
 
-![Grafana](../../img/grafana.jpg)
+![grafana](https://user-images.githubusercontent.com/73404/108544147-57710000-72e6-11eb-8d0d-ad5b7db22e09.jpg)
 
 #### Integration
 
