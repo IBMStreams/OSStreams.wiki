@@ -1,10 +1,16 @@
 # Cloud-native Streams
 
-OSStreams provides a high performance streams computing solution to the most demanding data analytics customers. It is a leader in its category because it enables customers to develop, deploy and  maintain long-running streaming applications that can process large volumes of data with high throughput and low latency.
+OSStreams provides a high performance streams
+computing solution to the most demanding data analytics customers. It is a
+leader in its category because it enables customers to develop, deploy and 
+maintain long-running streaming applications that can process large volumes 
+of data with high throughput and low latency.
 
 ## Getting Started 
 
-This section documents the steps to get started with OSStreams on a local Kubernetes deployment. It covers MacOS but the instructions should be trivially translatable to Linux or Window.
+This section documents the steps to get started with OSStreams on a local
+kubernetes deployment. Only MacOS is covered but all instructions are trivially
+translatable to GNU/Linux.
 
 ### Software installation
 
@@ -12,6 +18,7 @@ This section documents the steps to get started with OSStreams on a local Kubern
 
 1. Install [Homebrew](https://brew.sh)
 2. Install `kubectl`: `brew install kubectl`
+3. Install `redis-cli`: `brew install redis`
 
 #### Docker and Kubernetes
 
@@ -36,7 +43,9 @@ You need to install _all_ the custom resource definitions located at
 $ kubectl apply -f src/java/platform/com.ibm.streams.controller/crds/streams-job.yaml
 customresourcedefinition.apiextensions.k8s.io/streamsjobs.streams.ibm.com created
 ```
-Note that applying the custom resource definitions to your Kubernetes instance persists across starting and stopping Kubernetes itself. However, if we change these definitions during development, we need to re-apply them.
+Note that applying the custom resource definitions to your Kubernetes instance
+persists across starting and stopping Kubernetes itself. However, if we change
+these definitions during development, we need to re-apply them.
 
 #### Install the role-based credentials
 
@@ -53,7 +62,10 @@ kubectl apply -f src/java/platform/com.ibm.streams.controller/templates/operator
 
 ##### Application bundles
 
-Application bundles are automatically loaded from a GitHub URL. When loading a bundle from a private GitHub account or an IBM GHE account, you will need a personal token. To use this token, create a `Secret` with a `token` field that contains your token:
+Application bundles are automatically loaded from a GitHub URL. When loading a
+bundle from a private GitHub account or an IBM GHE account, you will need a
+personal token. To use this token, create a `Secret` with a `token` field that
+contains your token:
 ```yaml
 apiVersion: v1
 kind: Secret
@@ -81,7 +93,8 @@ https://api.${GITHUB_URL}/repos/${USER}/${REPOSITORY}/contents/${PATH_TO_BUNDLE}
 ```
 #### Using the metrics
 
-We use `Prometheus` to scrap the runtime metrics and `Grafana` to display them. Declarations to use them are located here:
+We use `Prometheus` to scrap the runtime metrics and `Grafana` to display them.
+Declarations to use them are located here:
 ```
 src/java/platform/com.ibm.streams.controller/templates/metrics
 ```
@@ -91,4 +104,5 @@ $ kubectl apply -f prometheus-operator.yaml
 $ kubectl apply -f prometheus-rbac.yaml
 $ kubectl apply -f streams-metrics.yaml
 ```
-Then, using your web browser, navigate to `localhost:30800` for the `Prometheus` console, and `localhost:30900` for the `Grafana` console.
+Then, using your web browser, navigate to `localhost:30800` for the `Prometheus`
+console, and `localhost:30900` for the `Grafana` console.
