@@ -147,7 +147,7 @@ be needed.
 
 ### Import/Export job creation
 
-![Events](../../img/impexp_events.png)
+![impexp_events](https://user-images.githubusercontent.com/73404/108544627-057caa00-72e7-11eb-9253-72132b103c19.png)
 
 ## Implementation details
 
