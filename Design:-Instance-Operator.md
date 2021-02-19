@@ -1,4 +1,4 @@
-# Streams Controller
+# Instance Operator
 
 ## Architecture
 
