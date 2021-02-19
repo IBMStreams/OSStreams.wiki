@@ -30,7 +30,7 @@ ADL -> Logical Model -> Topology Model -> Fuser -> AADL transformations. The
 initial PE count can be either arbitrary or passed to the backend as an argument
 through the Job description.
 
-![Pipeline](../../img/v5_pipeline.png)
+![v5_pipeline](https://user-images.githubusercontent.com/73404/108544288-8be4bc00-72e6-11eb-9cc0-94f45cc8dcb1.png)
 
 The backend role is double:
 
@@ -207,7 +207,7 @@ the runtime domain.
 Restart policies impact the way PE shutdown is handled by the processing element
 controller. In Streams 4.3, PE shutdown is categorized as follows:
 
-![PE shutdown](../../img/PE_Shutdown.png)
+<img width="1116" alt="PE_Shutdown" src="https://user-images.githubusercontent.com/73404/108544381-a74fc700-72e6-11eb-8f8a-fa150dfd05ea.png">
 
 External shutdowns triggered by the `streamtool` commands `stoppe` and
 `restartpe`, and internal shutdowns triggered by crashes are are sensitive to
